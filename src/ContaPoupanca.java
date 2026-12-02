@@ -13,7 +13,7 @@ public class ContaPoupanca extends Conta implements FechamentoMensal {
      double juros = getSaldo() * taxaJuros;
       depositar(juros);
       System.out.println("Juros de R$ " + String.format("%.2f", juros)
-             + " aplicados na conta " + getNumero() + ".");
+             + " aplicados na conta do banco " + getNumero() + ".");
     }
     @Override
     public void fecharMes(){

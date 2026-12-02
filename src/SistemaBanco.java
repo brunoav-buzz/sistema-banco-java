@@ -2,7 +2,7 @@
  * @author Bruno
  */
 public class SistemaBanco {
-   public static void main(String[] args) {
+   public static void main(String[]args){
       
        ContaCorrente cc = new ContaCorrente(1,"Ana",15.00);
         ContaPoupanca cp = new ContaPoupanca(2,"Bruno",0.01);

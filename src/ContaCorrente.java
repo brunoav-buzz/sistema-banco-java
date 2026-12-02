@@ -11,8 +11,8 @@ public class ContaCorrente extends Conta implements FechamentoMensal{
 
     public void cobrarManutencao(){
       if(sacar(taxaManutencao)){
-        System.out.println("Manutenção de R$ " + String.format("%.2f", taxaManutencao)
-            + " cobrada da conta " + getNumero() + ".");
+        System.out.println("Manutencao de R$ " + String.format("%.2f", taxaManutencao)
+            + " cobrada da conta no banco " + getNumero() + ".");
         }
     }
 
